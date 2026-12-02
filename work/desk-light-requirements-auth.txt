@@ -1,0 +1,3 @@
+# First-time authorization only (try_jjz_direct.py): reads the Mi Home for Windows session.
+mijiaAPI==5.0.0
+tzlocal==5.4.5

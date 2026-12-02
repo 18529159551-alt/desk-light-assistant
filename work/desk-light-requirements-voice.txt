@@ -1,0 +1,4 @@
+# Optional voice input (also needs the SenseVoice model in <data>/desk-light-voice, about 228 MiB).
+numpy==2.4.6
+sherpa-onnx==2.0.3
+sounddevice==0.5.6

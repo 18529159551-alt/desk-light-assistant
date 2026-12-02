@@ -1,0 +1,7 @@
+# Daily runtime: window, Bluetooth, activity detection, Ollama/weather requests.
+bleak==3.1.0
+cryptography==50.0.2
+PySide6-Essentials==6.12.0
+pywin32==312
+requests==2.34.2
+winrt-Windows.Media.Control==4!10.0.28000.2957

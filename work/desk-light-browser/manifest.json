@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "桌前灯带 · 浏览器观影识别",
+  "version": "1.2.0",
+  "description": "仅在桌前灯带启用自动场景时识别支持网站的全屏观影。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtJba4TIgtsOuO8dEW0JVgLKrix8glxU8lBlcqACOy7m9Nn1FAqBhzfeL6WxCt7FiN4r6EZDrMGPqhv2e5IwbxFQNejgveSfdufLwWGfYvEIBbBnCivve2voSr80HJd/gIC6INJTSZjuEB1zG79JwxTCmtO5VhekBBsWhH6YEZElSAK6Nj4Rnh9GsIEfBqBKo7Xsi9D+Y9OLyNx8lIwE8rcYa9zxBUcbDGTgeUICOfKcOiuuLUpkrccRcufncyQ/WQODcND7DqHK4Nb394z/UKOzMtDcVrGCDSigk9yYcKRpACLrUiUHDFL9tH1xNncTMuSEjRfUdwWFHNgl8ZF86gwIDAQAB",
+  "background": {
+    "service_worker": "bridge.js"
+  },
+  "permissions": ["scripting"],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "https://*.bilibili.com/*",
+    "https://*.iqiyi.com/*",
+    "https://*.youku.com/*",
+    "https://v.qq.com/*",
+    "https://*.mgtv.com/*",
+    "https://*.netflix.com/*",
+    "https://*.disneyplus.com/*",
+    "https://*.primevideo.com/*",
+    "https://*.youtube.com/*"
+  ]
+}

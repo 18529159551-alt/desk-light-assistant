@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local environment and models (kept on the machine only)
+work/light-ble-venv/
+work/toolchain/
+work/desk-light-voice/
+
+# Authorization, device choice, settings, logs
+*.dpapi
+work/jjz-ble-device.txt
+work/desk-light-settings.json
+work/desk-light-session.lock
+work/logs/
+*.log
+review-data/

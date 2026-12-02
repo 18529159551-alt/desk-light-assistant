@@ -1,0 +1,4 @@
+# Full install, same packages as before. Split files allow packaging voice as an optional component.
+-r desk-light-requirements-core.txt
+-r desk-light-requirements-voice.txt
+-r desk-light-requirements-auth.txt
